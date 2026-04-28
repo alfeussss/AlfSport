@@ -1,0 +1,431 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|c:\\users\\alf\\desktop\\\u0443\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0438\u0441 \u043A\u0443\u0440\u0441\u0430\u0447\\alfsport\\alfsport\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\idorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\idorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\changepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\changepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\inf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\inf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\changepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\changepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\personalaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\personalaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\personalaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\personalaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\idorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\idorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\picture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\picture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\alfsport\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEAA4908-E70F-4A46-9F93-DB112303F911}|AlfSport\\AlfSport.csproj|solutionrelative:alfsport\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ChangePass.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\ChangePass.cs",
+              "RelativeDocumentMoniker": "AlfSport\\ChangePass.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\ChangePass.cs",
+              "RelativeToolTip": "AlfSport\\ChangePass.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T17:36:40.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Wallet.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Wallet.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Wallet.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Wallet.cs",
+              "RelativeToolTip": "AlfSport\\Wallet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:49:32.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reg.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Reg.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Reg.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Reg.cs",
+              "RelativeToolTip": "AlfSport\\Reg.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwCIAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T00:19:34.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Log.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Log.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Log.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Log.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\Log.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T00:18:22.124Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Reg.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Reg.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Reg.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Reg.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\Reg.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T00:18:12.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Form1.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Form1.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:55:34.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Form1.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Form1.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Form1.cs",
+              "RelativeToolTip": "AlfSport\\Form1.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:20:49.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Catalog.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Catalog.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Catalog.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Catalog.cs",
+              "RelativeToolTip": "AlfSport\\Catalog.cs",
+              "ViewState": "AgIAAFgVAAAAAAAAAAAAAHMVAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:47:23.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Log.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Log.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Log.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Log.cs",
+              "RelativeToolTip": "AlfSport\\Log.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T23:55:45.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PersonalAccount.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\PersonalAccount.cs",
+              "RelativeDocumentMoniker": "AlfSport\\PersonalAccount.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\PersonalAccount.cs",
+              "RelativeToolTip": "AlfSport\\PersonalAccount.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAiwIQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T17:21:52.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Catalog.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Catalog.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Catalog.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Catalog.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\Catalog.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:47:20.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Cart.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Cart.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Cart.cs",
+              "RelativeToolTip": "AlfSport\\Cart.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAqwDUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:52:09.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Accounts.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Accounts.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Accounts.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Accounts.cs",
+              "RelativeToolTip": "AlfSport\\Accounts.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswFwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T03:42:50.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Orders.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Orders.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Orders.cs",
+              "RelativeToolTip": "AlfSport\\Orders.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwNcAAADiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:48:48.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Inf.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Inf.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Inf.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Inf.cs",
+              "RelativeToolTip": "AlfSport\\Inf.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwEsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:46:12.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Orders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Orders.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Orders.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Orders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\Orders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:00:16.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Accounts.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Accounts.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Accounts.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Accounts.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\Accounts.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T03:39:34.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PersonalAccount.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\PersonalAccount.cs",
+              "RelativeDocumentMoniker": "AlfSport\\PersonalAccount.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\PersonalAccount.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\PersonalAccount.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:05:06.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\AdminForm.cs",
+              "RelativeDocumentMoniker": "AlfSport\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\AdminForm.cs",
+              "RelativeToolTip": "AlfSport\\AdminForm.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T03:53:51.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\AdminForm.cs",
+              "RelativeDocumentMoniker": "AlfSport\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T03:52:55.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Program.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Program.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Program.cs",
+              "RelativeToolTip": "AlfSport\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAD4vxYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:07:02.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "idOrders.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\idOrders.cs",
+              "RelativeDocumentMoniker": "AlfSport\\idOrders.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\idOrders.cs",
+              "RelativeToolTip": "AlfSport\\idOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T23:15:14.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Picture.cs",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Picture.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Picture.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Picture.cs",
+              "RelativeToolTip": "AlfSport\\Picture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:01:24.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Cart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Cart.cs",
+              "RelativeDocumentMoniker": "AlfSport\\Cart.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\Cart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\Cart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:53:15.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "idOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\idOrders.cs",
+              "RelativeDocumentMoniker": "AlfSport\\idOrders.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\idOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\idOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T23:12:25.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChangePass.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\ChangePass.cs",
+              "RelativeDocumentMoniker": "AlfSport\\ChangePass.cs",
+              "ToolTip": "C:\\Users\\alf\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0418\u0421 \u043A\u0443\u0440\u0441\u0430\u0447\\AlfSport\\AlfSport\\ChangePass.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AlfSport\\ChangePass.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T17:25:49.521Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
